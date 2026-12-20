@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:spaceshootergame\\frmstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:spaceshootergame\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:1:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:spaceshootergame\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:spaceshootergame\\frmStart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:spaceshootergame\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Properties\\Resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:spaceshootergame\\Properties\\Resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:2:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:spaceshootergame\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmStart.cs",
+              "DocumentMoniker": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\frmStart.cs",
+              "ToolTip": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs",
+              "RelativeToolTip": "spaceshootergame\\frmStart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:19:42.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Form1.cs",
+              "ToolTip": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs [Design]",
+              "RelativeToolTip": "spaceshootergame\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:46:26.272Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Program.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Program.cs",
+              "ToolTip": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Program.cs",
+              "RelativeToolTip": "spaceshootergame\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:50:09.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmStart.cs [Design]",
+              "DocumentMoniker": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\frmStart.cs",
+              "ToolTip": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs [Design]",
+              "RelativeToolTip": "spaceshootergame\\frmStart.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:58:14.962Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Form1.cs",
+              "ToolTip": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeToolTip": "spaceshootergame\\Form1.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAA6wAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:12:38.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "spaceshootergame\\Properties\\Resources.resx",
+              "ToolTip": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Properties\\Resources.resx",
+              "RelativeToolTip": "spaceshootergame\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-19T21:58:41.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\cs semester 2nd\\OOPS\\C#\\week#11\\Folder\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Form1.cs",
+              "ToolTip": "D:\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:12:12.194Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
